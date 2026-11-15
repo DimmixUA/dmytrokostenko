@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dmytro Kostenko</title>
+<meta name="description" content="Dmytro Kostenko. X growth, AI agents and influencer marketing for crypto, iGaming and AI products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Silkscreen&display=swap">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <!-- HOME: 4 worlds -->
+  <main id="home" class="view">
+    <header class="bar">
+      <span class="px">DMYTRO KOSTENKO</span>
+      <span class="px dim" id="clock">WARSAW 00:00</span>
+    </header>
+    <div class="grid">
+      <a class="cell" href="#x" data-scene="x"><canvas></canvas><span class="label">X</span><span class="hint px">MAKE ORGANIC WORK FOR YOU ON X</span></a>
+      <a class="cell" href="#ai" data-scene="ai"><canvas></canvas><span class="label">AI AGENTS</span><span class="hint px">AI AGENTS INSTEAD OF 10 WORKERS</span></a>
+      <a class="cell" href="#links" data-scene="links"><canvas></canvas><span class="label">LINKS</span><span class="hint px">TELEGRAM · LINKEDIN · EMAIL</span></a>
+      <a class="cell" href="#influencer" data-scene="influencer"><canvas></canvas><span class="label">INFLUENCER<br>MARKETING</span><span class="hint px">BUDGET → CREATOR → AUDIENCE</span></a>
+      <i class="cross" aria-hidden="true"></i>
+    </div>
+    <footer class="bar">
+      <span class="px dim">GROWTH · CRYPTO · IGAMING · AI</span>
+      <span class="px dim">CLICK A WORLD</span>
+    </footer>
+  </main>
+
+  <!-- X -->
+  <section id="v-x" class="view page" hidden>
+    <nav class="bar"><a class="px back" href="#">← MAP</a><span class="px">X / TWITTER</span></nav>
+    <!-- X: before / after phones (draft). Phones are built in main.js, see "X page" block -->
+    <div class="xb" id="xb"></div>
+    <section class="dash" id="xdash"></section>
+    <p class="px dim xb-more">MORE BELOW ↓</p>
+    <div class="content">
+      <p class="lead">I grow accounts from zero. Mine, clients', side projects. <b>400K+ followers</b> generated on X in total.</p>
+      <div class="rows">
+        <div class="row"><span class="px">CLIENT</span><b>86K followers + 1M site visits</b><span>in 3 months</span></div>
+        <div class="row"><span class="px">IGAMING</span><b>0 → 60K followers</b><span>new crypto casino account, a few months</span></div>
+        <div class="row"><span class="px">CLIENT</span><b>30K followers + 8K waitlist</b><span>in 2 weeks</span></div>
+        <div class="row"><span class="px">CLIENT</span><b>30K followers</b><span>in 1 month</span></div>
+        <div class="row"><span class="px">AI</span><b>14M+ views</b><span>4 AI persona accounts from zero, &lt; 2 months · <a href="https://x.com/kaiandai" target="_blank" rel="noopener">kaiandai</a> · <a href="https://x.com/onchainmilady" target="_blank" rel="noopener">onchainmilady</a></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI -->
+  <section id="v-ai" class="view page" hidden>
+    <nav class="bar"><a class="px back" href="#">← MAP</a><span class="px">AI AGENTS</span></nav>
+    <div class="hero tall"><canvas data-scene="ai-big"></canvas>
+      <div class="tip px" id="tip" hidden></div>
+      <p class="hero-note px dim">HOVER AN AGENT</p>
+    </div>
+    <div class="content">
+      <p class="lead">I don't just use AI tools. I run my own crew of agents, every day.</p>
+      <div class="rows">
+        <div class="row"><span class="px" style="color:var(--claude)">CLAUDE ×5</span><b>Personal agent + projects</b><span>tracks my tasks and thoughts, one project per direction, animations and video edits</span></div>
+        <div class="row"><span class="px">GPT ×3</span><b>Research and ideas</b><span>second brain for research, ideas and checks</span></div>
+        <div class="row"><span class="px" style="color:var(--claw)">OPENCLAW ×10</span><b>Content team</b><span>research, analysis, copy, visuals, supervision, orchestration. End to end, on their own</span></div>
+        <div class="row"><span class="px">RESULT</span><b>14M+ views in &lt; 2 months</b><span>4 AI persona accounts on X, ~150 posts, best one ~1.2M</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFLUENCER -->
+  <section id="v-influencer" class="view page" hidden>
+    <nav class="bar"><a class="px back" href="#">← MAP</a><span class="px">INFLUENCER MARKETING</span></nav>
+    <div class="hero"><canvas data-scene="inf-big"></canvas>
+      <div class="hero-text right">
+        <p class="px dim">USERS FROM ONE CAMPAIGN</p>
+        <p class="num"><b id="users">0</b></p>
+      </div>
+    </div>
+    <div class="content">
+      <p class="lead">Hundreds of creators in US, Asia, CIS and Africa. Every deal negotiated by me, every one tracked by referrals.</p>
+      <div class="deal-box">
+        <p class="px dim">CREATOR ASKED</p>
+        <p class="price"><s>$400</s> <b id="deal">$400</b></p>
+        <p class="px dim">PER POST · I CLOSED IT</p>
+      </div>
+      <div class="rows">
+        <div class="row"><span class="px">CRYPTO</span><b>~90,000 users</b><span>40 creators signed instead of 20 on a $30K budget</span></div>
+        <div class="row"><span class="px">TON</span><b>Notcoin, CIS</b><span>first creator in, $0 budget, squad on the same leaderboard page as Durov's</span></div>
+        <div class="row"><span class="px">GAME</span><b>40K users in &lt; 1 month</b><span>My Friend Is Bob, under $2K on creators</span></div>
+        <div class="row"><span class="px">ROI</span><b>Stopped a campaign on numbers</b><span>competitor volume was ~7x fake, referred users could never pay back</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINKS -->
+  <section id="v-links" class="view page" hidden>
+    <nav class="bar"><a class="px back" href="#">← MAP</a><span class="px">LINKS</span></nav>
+    <div class="content">
+      <p class="lead">Fastest way to reach me is Telegram. I answer the same day.</p>
+      <div class="tiles">
+        <a class="tile" href="https://t.me/dimmix_ua" target="_blank" rel="noopener"><canvas data-logo="tg"></canvas><span class="px dim">TELEGRAM</span><b>@dimmix_ua</b></a>
+        <a class="tile" href="https://www.linkedin.com/in/dmytro-kostenko-019720429" target="_blank" rel="noopener"><canvas data-logo="li"></canvas><span class="px dim">LINKEDIN</span><b>dmytro-kostenko</b></a>
+        <a class="tile small" href="mailto:dmytro04kos@gmail.com"><canvas data-logo="gm"></canvas><span class="px dim">EMAIL</span><b>dmytro04kos@gmail.com</b></a>
+      </div>
+    </div>
+  </section>
+
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
